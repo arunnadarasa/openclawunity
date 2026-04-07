@@ -186,4 +186,4 @@ Scene uses **Input System** with **`InputSystemUIInputModule`** on **EventSystem
 
 ## License
 
-This demo is intended for the Clinical Game Jam Grand Final; align with your team’s chosen license for the published repo.
+This demo is intended for the Clinical Game Jam Grand Final; align with your team’s chosen license for the published repo. The [openclawunity](https://github.com/arunnadarasa/openclawunity) repository may include a separate `LICENSE` file (for example MIT).
