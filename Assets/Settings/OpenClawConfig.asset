@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 13a6baafc86c442c1a71754e5a0a4aa9, type: 3}
+  m_Name: OpenClawConfig
+  m_EditorClassIdentifier: 
+  gatewayBaseUrl: http://127.0.0.1:(xxxx)
+  bearerToken: (xxxx)
+  agentModel: openclaw/default
+  maxContextMessages: 20
+  timeoutSeconds: 120
